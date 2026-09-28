@@ -1,5 +1,11 @@
 [
   {
+    "id": "fc1911b9-7ae7-46a8-887a-7e05bbafa49d",
+    "type": "text",
+    "content": "Get-ChildItem \"$env:LOCALAPPDATA\\Microsoft\\Windows\\Explorer\\thumbcache_*.db\" | Select-Object Name,Length,LastWriteTime",
+    "ts": 1790586342
+  },
+  {
     "id": "8b56eccd-cba9-4fef-a873-d8e5ae52499b",
     "type": "image",
     "name": "Screenshot_2026-09-04_23-40-55.png",
