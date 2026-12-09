@@ -1,5 +1,15 @@
 [
   {
+    "id": "3702bfde-4129-4921-8f9b-3acbc36a6264",
+    "type": "image",
+    "name": "IMG_2694.jpeg",
+    "mime": "image/jpeg",
+    "url": "https://raw.githubusercontent.com/fareeddoings-dev/Fareed/main/clipboard/uploads/1796830374685-IMG_2694.jpeg",
+    "fileSha": "1777487f3a6aeeb83f591344443ed0e6276d4480",
+    "size": 3168794,
+    "ts": 1796830385
+  },
+  {
     "id": "95bdeff8-94df-4653-9649-7dbd5c075152",
     "type": "text",
     "content": "https://www.cg.tuwien.ac.at/research/publications/2024/eichner-2024-erv/eichner-2024-erv-bachelor-thesis.pdf",
